@@ -4,7 +4,6 @@
          bootstrap="vendor/autoload.php"
          colors="true"
          cacheDirectory=".phpunit.cache"
-         executionOrder="depends,defects"
          shortenArraysForExportThreshold="10"
          beStrictAboutOutputDuringTests="true"
          displayDetailsOnPhpunitDeprecations="true"
@@ -18,6 +17,7 @@
             <directory>../2023/php/app</directory>
             <directory>../2024/php/app</directory>
             <directory>../2025/php/app</directory>
+            <directory>../2026/php/app</directory>
         </include>
     </source>
 

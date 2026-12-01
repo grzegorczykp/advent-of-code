@@ -10,6 +10,7 @@ $finder = PhpCsFixer\Finder::create()
         __DIR__ . '/../2023/php',
         __DIR__ . '/../2024/php',
         __DIR__ . '/../2025/php',
+        __DIR__ . '/../2026/php',
     ])
     ->exclude('vendor')
     ->name('*.php')
