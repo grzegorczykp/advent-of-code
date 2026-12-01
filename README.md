@@ -35,6 +35,21 @@ https://adventofcode.com/
         <td>  </td>
         <td>  </td>
     </tr>
+    <tr>
+        <td>Bash</td>
+        <td> * * </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+        <td>  </td>
+    </tr>
 </table>
 
 ## 2025
