@@ -73,4 +73,15 @@ final class Y2025 extends TestCase
         $this->assertArrayHasKey(1, $result);
         $this->assertEquals(3263827, $result[1]);
     }
+
+    public function testDay7(): void
+    {
+        $assignment = new \App2025\Assignments\Day7(true);
+        $result = $assignment->run();
+        $this->assertIsArray($result);
+        $this->assertArrayHasKey(0, $result);
+        $this->assertEquals(21, $result[0]);
+        //        $this->assertArrayHasKey(1, $result);
+        //        $this->assertEquals(40, $result[1]);
+    }
 }
